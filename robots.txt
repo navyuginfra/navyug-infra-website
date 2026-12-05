@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navyuginfra.github.io/navyug-infra-website/sitemap.xml
